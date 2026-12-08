@@ -1,0 +1,7 @@
+# STM32CubeIDE workspace state
+.metadata/
+*.launch
+
+# Generated firmware outputs
+/firmware/Debug/
+/firmware/Release/
