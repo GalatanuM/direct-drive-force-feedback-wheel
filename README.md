@@ -45,6 +45,12 @@ The [validation notes](docs/validation.md) include the scope capture and a host-
 - [Read the development notes](docs/development.md) to see how the USB and motor-control design evolved.
 - [Browse the application source](firmware/UserExtensions/Src), starting with [MotorControl.c](firmware/UserExtensions/Src/MotorControl.c) and [ForceFeedback.c](firmware/UserExtensions/Src/ForceFeedback.c).
 
-The project is licensed under the [MIT license](LICENSE). Bundled STM32 drivers and USB middleware retain their own [license notices](docs/references.md#bundled-software).
+## Contributing
+
+Issues and pull requests are welcome. To contribute a change, fork the repository, follow the [build guide](docs/build.md), and open a pull request against `main`. Describe what you changed and which checks you ran. For hardware changes, include the board and peripherals you used for testing.
+
+## License
+
+The original project code is provided under the [MIT license](LICENSE). Bundled STM32 drivers and USB middleware carry their own [license notices](docs/references.md#bundled-software).
 
 **Marco-Ionuț Gălățanu** · 2025 bachelor’s thesis · Gheorghe Asachi Technical University of Iași
